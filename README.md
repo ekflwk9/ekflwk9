@@ -27,4 +27,5 @@
 <span>
   <img src="https://img.shields.io/badge/Steamworks-000000?style=for-the-badge&logo=steam&logoColor=white" />
   <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" />
+  <img src="https://img.shields.io/badge/Unity_Ads-000000?style=for-the-badge&logo=unity&logoColor=white" />
 </span>
