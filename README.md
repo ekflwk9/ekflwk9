@@ -16,10 +16,10 @@
 <br/>
 
 <span>
-  <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kilo_Code-F8F674?style=for-the-badge&logo=kilocode&logoColor=black" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
-  <img src="https://img.shields.io/badge/GPT-E5E5E5?style=for-the-badge&logo=openai&logoColor=black" />
+  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kilo_Code-F8F674?style=flat-square&logo=kilocode&logoColor=black" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/ChatGPT-E5E5E5?style=flat-square&logo=openai&logoColor=black" />
 </span>
 
 <br/>
