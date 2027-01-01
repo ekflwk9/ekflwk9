@@ -1,6 +1,6 @@
 <span>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Apps_Script-8B1A1A?style=for-the-badge&logo=googleappsscript&logoColor=white" />
   <img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white" />
   <img src="https://img.shields.io/badge/Notion-191919?style=for-the-badge&logo=notion&logoColor=white" />
 </span>
@@ -36,6 +36,6 @@
 
 <span>
   <img src="https://img.shields.io/badge/Steamworks-171A21?style=for-the-badge&logo=steam&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Play-34C759?style=for-the-badge&logo=googleplay&logoColor=white" />
   <img src="https://img.shields.io/badge/Unity_Ads-222222?style=for-the-badge&logo=unity&logoColor=white" />
 </span>
