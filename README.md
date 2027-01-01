@@ -15,12 +15,10 @@
 
 <br/>
 
-</span>
   <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
   <img src="https://img.shields.io/badge/Kilo_Code-F8F674?style=for-the-badge&logo=kilocode&logoColor=black" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
   <img src="https://img.shields.io/badge/GPT-412991?style=for-the-badge&logo=openai&logoColor=white" />
-</span>
 
 <br/>
 
